@@ -1,12 +1,31 @@
 {
  "schema": 1,
  "created": 1796441651429,
- "updated": 1796441651432,
+ "updated": 1796451186299,
  "licenses": [],
- "admins": [],
+ "admins": [
+  {
+   "id": "d6a3c70f093e",
+   "name": "김패월",
+   "salt": "5793ec4aebe365b3d1b36118cd5726e4",
+   "verifier": "894063143174e61f20ddb91f7aaa1e741e375d9661d23127122d1e067d4e0567",
+   "perms": [
+    "create",
+    "edit",
+    "extend",
+    "suspend",
+    "delete",
+    "export"
+   ],
+   "created": 1796451186298,
+   "createdBy": "기본 관리자",
+   "hint": "YFHL",
+   "wrap": "jp6XaJ0UuTYQzkGj.hBIiSbIBMoO5JYoJCrE4jY+AgCGn6bqeocYJDUOcFpfiD6Ul4QGKNJXmjvtqioWr/DIN74bmhY8psw==.SH9hLgkJfMDyxxYv4SehcA=="
+  }
+ ],
  "master": {
   "wrap": "YrnN/pPKre0pNhvF.+yh8cAcAHczYRbtpC/hSkMC34QLcuJY6+lhOYF4meoNhrUG3I9kove2rZ9ry81/kRtSAM6lZamn7fA==.4YSVJ7WGimpUUO9LlP6bEw=="
  },
  "tokenEnc": "3kvtnjZT74z38vmn.MJs/yhVSvnEbmgFcAVQIOt+GTrTthRICxR7M0cEZaCl3w7TFsldLSLERj2YzYa8hUM/z3Q==.7KKGpjpFVMcsPlitT+2ABQ==",
- "log": "1PAMJpt+hwTutS8+.i8k=.qBYDWJpxdfpqghLgd7PoGw=="
+ "log": "q9EnLlbqu1YDXL9p.SBHjFyGLOMFeqx28xc5THnirPsv8TV8xrbZNy6r/Q1CZ6CYcOzERoS0oShVlK10+FG56dn9DDkxY5KWBGcUM8CAKqqcSznksyPS5RXYwVHHRf4GF2i5txjwSIh2OCDnGjFdNhTMiO1fJMw==.+Yl6S41pf7nWZVu1hsD49w=="
 }
