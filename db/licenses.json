@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "created": 1796441651429,
- "updated": 1796569304877,
+ "updated": 1796569320457,
  "licenses": [],
  "admins": [
   {
@@ -22,12 +22,12 @@
    "createdBy": "기본 관리자",
    "hint": "YFHL",
    "wrap": "jp6XaJ0UuTYQzkGj.hBIiSbIBMoO5JYoJCrE4jY+AgCGn6bqeocYJDUOcFpfiD6Ul4QGKNJXmjvtqioWr/DIN74bmhY8psw==.SH9hLgkJfMDyxxYv4SehcA==",
-   "disabled": false
+   "disabled": true
   }
  ],
  "master": {
   "wrap": "YrnN/pPKre0pNhvF.+yh8cAcAHczYRbtpC/hSkMC34QLcuJY6+lhOYF4meoNhrUG3I9kove2rZ9ry81/kRtSAM6lZamn7fA==.4YSVJ7WGimpUUO9LlP6bEw=="
  },
  "tokenEnc": "3kvtnjZT74z38vmn.MJs/yhVSvnEbmgFcAVQIOt+GTrTthRICxR7M0cEZaCl3w7TFsldLSLERj2YzYa8hUM/z3Q==.7KKGpjpFVMcsPlitT+2ABQ==",
- "log": "CeyWhM869NA1O2Fx.cJSiC+xJugtz3IzqvTWmdOuqWrVm5FGKD3ZLElxMU/xVtn7P3TH2hGeTYezD11uh60WySR4dqw5RM1SKhIU0BpPsq6mm3RjFFQ1cjbLdD+BIpOGEV5tT34kQ6352F8o2nVpBMGEShkYrvKSnnm6NBO0xgVdlM41KFbvJ7T/TO4z4EHBv7yd3M99QNpd/R8dZdPR71e6QvD8zsjY7b5O0+YZp4PJI/BmDbRo01psjfFtPmIW3wzYmTI1EwROVeY3xWhUzLMXX5LKQyNw26aKcOuDcaNuLKrqUqH6a8a92Bd0F399xAj+n6PZKcWuKVQ/HomZkmFCoj3jhOukTUE5Qm3qATcKekZH0bB60OziQQwswYNTP0EgMf3YcfY+UhIjbo6scUJ+dwTZuP56/08e8J3qgCKk5A0P3owOOHiD4F/MRpt1KLFmCleqFc0eJeqbRzsyHqEAwF12g+cuzATiZtgHazMSyki01cL/yGcm7+H/ZVmgn+i/3SSCHxTZd0+32oPPO6FuwBU+GgUK1cTLzhTmSg9c3JA+xlinlDj7Srn4Z8OUUytj3enh9OgCOXnIEjOxpNqzhEeHhn+KNO0D5KohcltoR6PT602k3vsSU6pzZjh5aYxxMoSvnj8ytSKuFN2MAoG9mFVZswS42WGYpWq65E4s1X8816kvPnM1h.72qkAsDdj1zulEXkTXqrJA=="
+ "log": "rQelcIdw8PuN1c7P.51Su9vVhoUhUClm/Y6NWgjL1x0nEgpeXSiYjpfBYEYi+rPEuDjVQwQTnwNszbg6MMDj6MY7Vhr1PwIZh7KADXhIPD3RM2/Aab7h2Y5vrFuwsBgAxzYJxT/8qinmMUF3Zp0c39bTaoNbo93/gDhjzMeTXLnEi9WresU477Fhdads+xukjzeMmnh8LSiFWGGICMQIk1hiBb/GTd+nSi6tDCLTtufki3s/S4m73Qem0PEy9a4l+YraT8BLUhJFZB42wPvhNwAgSqWe571yIG8tEu+VJ7J1cs8U/oLfFiauCzLKbzmOiY297biuq+CXAu++d4ToCveIauMbnJA3BoJEpmau7Pa7nmQm9QsgvHxUMjc/6CVwDrzVCy5yfcCKGPR4kTYudj941jJQCcctfJqowfP4GxxqZffVQNIn1Zfz1km6Uweir32U4gGcFpVhW9GtzF/HxgzsBdsA0JeHYc+vb/L/6SLhvIfl9kPlpgcfgjA8Es4f4nqyq8MkNx+vIBZcJHLCGSOhHzbVry1eoKl4blq7TCvDCQhNNYDPx2M/Ppz56XXUIZvUvOyanwEbJcCNd0bvzqLXP6LMSasBGBKpgFYaXHWLEq8FdEWtc76P7N12I+EqC4k8I2OXEXIRjprplzA68akDuhvJIcZwRZPVmCsZGD6EnQ7xpMvBl5qzC+AMOustu7ParVR+qICZBkGuO9F4uZNN8YJl5xlsG2VQIkBj1hWY407kVTJ2ReRs38NnxmdCyFPSLYoaLYcYhfkBdgJZo3aalag579YkeFrFN6O93+SBFh4croBgxpp93dcOSq08=.b7douTaAR16uN1tZ74jUlQ=="
 }
