@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "created": 1796441651429,
- "updated": 1796451186299,
+ "updated": 1796569295407,
  "licenses": [],
  "admins": [
   {
@@ -15,7 +15,8 @@
     "extend",
     "suspend",
     "delete",
-    "export"
+    "export",
+    "notice"
    ],
    "created": 1796451186298,
    "createdBy": "기본 관리자",
@@ -27,5 +28,5 @@
   "wrap": "YrnN/pPKre0pNhvF.+yh8cAcAHczYRbtpC/hSkMC34QLcuJY6+lhOYF4meoNhrUG3I9kove2rZ9ry81/kRtSAM6lZamn7fA==.4YSVJ7WGimpUUO9LlP6bEw=="
  },
  "tokenEnc": "3kvtnjZT74z38vmn.MJs/yhVSvnEbmgFcAVQIOt+GTrTthRICxR7M0cEZaCl3w7TFsldLSLERj2YzYa8hUM/z3Q==.7KKGpjpFVMcsPlitT+2ABQ==",
- "log": "q9EnLlbqu1YDXL9p.SBHjFyGLOMFeqx28xc5THnirPsv8TV8xrbZNy6r/Q1CZ6CYcOzERoS0oShVlK10+FG56dn9DDkxY5KWBGcUM8CAKqqcSznksyPS5RXYwVHHRf4GF2i5txjwSIh2OCDnGjFdNhTMiO1fJMw==.+Yl6S41pf7nWZVu1hsD49w=="
+ "log": "ckHlU8Oxf6ZyLoeO.mKXDT9K6j2S40AaTerFWIzBlObdKBDH1Y4s8YVh7sXdJcft1XWum6iESJzk8brtwRQcl0aRx4zhHq+mB/SsvOKi8JLkK7uZLrrcAceC5E+Q7QLeMV4Tz7kq+xtQwNTCWiWHLjYScJPgstPSnS5giUFaYetIBjvqGlFKCkZ3BPKO9renCTlxY4a/ekh57mEDAQualwUNMJM5Lyv+Z++nsjCe54Fxtlf1nLc9JQ+Mz+1ygjr8nEHj6ns2jISEwsBtYe8R8SlqOv4l61QOjqLuv.pHC/AltOgXPFKrPsV27zrQ=="
 }
