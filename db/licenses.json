@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "created": 1796441651429,
- "updated": 1796569295407,
+ "updated": 1796569301928,
  "licenses": [],
  "admins": [
   {
@@ -21,12 +21,13 @@
    "created": 1796451186298,
    "createdBy": "기본 관리자",
    "hint": "YFHL",
-   "wrap": "jp6XaJ0UuTYQzkGj.hBIiSbIBMoO5JYoJCrE4jY+AgCGn6bqeocYJDUOcFpfiD6Ul4QGKNJXmjvtqioWr/DIN74bmhY8psw==.SH9hLgkJfMDyxxYv4SehcA=="
+   "wrap": "jp6XaJ0UuTYQzkGj.hBIiSbIBMoO5JYoJCrE4jY+AgCGn6bqeocYJDUOcFpfiD6Ul4QGKNJXmjvtqioWr/DIN74bmhY8psw==.SH9hLgkJfMDyxxYv4SehcA==",
+   "disabled": true
   }
  ],
  "master": {
   "wrap": "YrnN/pPKre0pNhvF.+yh8cAcAHczYRbtpC/hSkMC34QLcuJY6+lhOYF4meoNhrUG3I9kove2rZ9ry81/kRtSAM6lZamn7fA==.4YSVJ7WGimpUUO9LlP6bEw=="
  },
  "tokenEnc": "3kvtnjZT74z38vmn.MJs/yhVSvnEbmgFcAVQIOt+GTrTthRICxR7M0cEZaCl3w7TFsldLSLERj2YzYa8hUM/z3Q==.7KKGpjpFVMcsPlitT+2ABQ==",
- "log": "ckHlU8Oxf6ZyLoeO.mKXDT9K6j2S40AaTerFWIzBlObdKBDH1Y4s8YVh7sXdJcft1XWum6iESJzk8brtwRQcl0aRx4zhHq+mB/SsvOKi8JLkK7uZLrrcAceC5E+Q7QLeMV4Tz7kq+xtQwNTCWiWHLjYScJPgstPSnS5giUFaYetIBjvqGlFKCkZ3BPKO9renCTlxY4a/ekh57mEDAQualwUNMJM5Lyv+Z++nsjCe54Fxtlf1nLc9JQ+Mz+1ygjr8nEHj6ns2jISEwsBtYe8R8SlqOv4l61QOjqLuv.pHC/AltOgXPFKrPsV27zrQ=="
+ "log": "1Nu5eF+18wWKCqeA.FvcbNRxDCpb+sa7bxdj6eVn6bDvy486s+fdjLetR/0TarxqdlH80CYWbIiR/+SAJ6DtVOb4JKXBxkuFyOJwbw9mo0UaD4fv+oabOVFo4G/ppDjQk4xEUKYxOmDLnQaS0iAqJ+uNjl8eNV5zMmifIFRRkFzPD2P+jTl/YOJFJIn+kSpTnLgBA7/XU0EDewZNKpoXqOG2jLPvyOMqbItabP+jUYbGWr7h6vxaEJwYl3fcehnoQslJ7KiymMeTyVtuWpiiacGdWqynovU+7eRjvi+ZX0PoouFB4mzIdnr+A+fM16KS7+EwetExIVT5yhkUaQ9TWFoOBwMbWe/UfZwg39ZT3WzsiimD7T7rjU98gK//tp0WgVAw0MLXEBU5sR+UL3uiV8ld33T4wk5RRPLCB+72sLOE=.WpZG2vKCkkW80MXhY7VqwA=="
 }
